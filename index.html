@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Order summary card</title>
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+      body {
+        background-color: hsl(227, 84%, 90%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-image: url(./pattern-background-desktop.svg);
+        background-repeat: no-repeat;
+      }
+      .container {
+        background-color: white;
+        width: 358px;
+        height: 540px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+      }
+      .img {
+        width: 400px;
+        border-radius: 10px 10px 0px 0px;
+        margin-top: -20px;
+        margin-left: -20px;
+        margin-right: -20px;
+      }
+      .music {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 100px;
+        margin-top: -10px;
+        background-color: hsl(225, 100%, 97%);
+        border-radius: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        height: 100px;
+      }
+      .annual {
+        margin-left: -80px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 12px;
+      }
+      button {
+        width: 310px;
+        height: 50px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+        margin-bottom: 0px;
+      }
+      .button1 {
+        background-color: hsl(245, 75%, 52%);
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        box-shadow: 0px 10px 20px hsl(245, 81%, 79%);
+        border-bottom: white;
+        border-right: white;
+      }
+      .button2 {
+        background-color: white;
+        color: rgb(161, 160, 160);
+        border-bottom: white;
+        border-right: white;
+      }
+      h2 {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin-top: 40px;
+      }
+      .p1 {
+        text-align: center;
+        color: hsl(225, 13%, 52%);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        line-height: 1.5;
+        margin-top: -5px;
+        font-size: 12px;
+        padding-left: 50px;
+        padding-right: 50px;
+        margin-bottom: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        class="img"
+        src="./images/illustration-hero.svg"
+        alt="Illustration Hero"
+      />
+      <h2>Order Summary</h2>
+      <p class="p1">
+        You can now listen to millions of songs, audiobooks, and podcasts on any
+        device anywhere you like!
+      </p>
+      <div class="music">
+        <img style="width: 40px" src="images/icon-music.svg" alt="icon music" />
+        <p class="annual">
+          <b>Annual Plan</b><br />
+
+          $59.99/year
+        </p>
+        <a href="#">Change</a>
+      </div>
+      <button class="button1"><b>Proceed to Payment</b></button>
+      <button class="button2"><b>Cancel Order</b></button>
+    </div>
+  </body>
+</html>
